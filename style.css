@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #1dbf73, #3a4df5);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: #ffffff;
+    width: 360px;
+    padding: 30px 25px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+#title {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #222;
+}
+
+.description {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 22px;
+    line-height: 1.5;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #3a4df5;
+    box-shadow: 0 0 0 3px rgba(58, 77, 245, 0.15);
+}
+
+#btnClick {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #3a4df5, #1dbf73);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#btnClick:hover {
+    background: linear-gradient(135deg, #1dbf73, #3a4df5);
+    transform: scale(1.02);
+}
+
+#btnClick:active {
+    transform: scale(0.98);
+}
+
+#output {
+    margin-top: 18px;
+    font-size: 14px;
+    color: #444;
+    min-height: 20px;
+}
